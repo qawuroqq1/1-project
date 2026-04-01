@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "DDq5ck6LlD5vAAx5MPn9NVySuK5lAOLcEHJXFA5Ybmg=",
+  "Source": "BookingSystem.WebApi",
+  "BasePath": "_content/BookingSystem.WebApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

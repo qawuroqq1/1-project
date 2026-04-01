@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UxVCh23IyNM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Данияр\\Desktop\\myapplication\\ConsoleApp1\\BookingSystem.Application\\BookingSystem.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Данияр\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

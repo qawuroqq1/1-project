@@ -1,0 +1,15 @@
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.csproj.AssemblyReference.cache
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.AssemblyInfoInputs.cache
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.AssemblyInfo.cs
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\bin\Debug\net8.0\BookingSystem.Application.deps.json
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\bin\Debug\net8.0\BookingSystem.Application.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\bin\Debug\net8.0\BookingSystem.Application.pdb
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\bin\Debug\net8.0\BookingSystem.Domain.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\bin\Debug\net8.0\BookingSystem.Domain.pdb
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingS.5EAA46C0.Up2Date
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\refint\BookingSystem.Application.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.pdb
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\ref\BookingSystem.Application.dll
