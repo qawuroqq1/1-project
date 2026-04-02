@@ -71,3 +71,6 @@ C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\obj
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\obj\Debug\net8.0\BookingSystem.WebApi.pdb
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\obj\Debug\net8.0\BookingSystem.WebApi.genruntimeconfig.cache
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\obj\Debug\net8.0\ref\BookingSystem.WebApi.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\obj\Debug\net8.0\BookingSystem.WebApi.sourcelink.json
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\bin\Debug\net8.0\BookingSystem.WebApi.xml
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.WebApi\obj\Debug\net8.0\BookingSystem.WebApi.xml

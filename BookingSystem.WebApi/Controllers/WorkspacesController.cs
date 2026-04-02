@@ -4,6 +4,9 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace BookingSystem.WebApi.Controllers;
 
+/// <summary>
+/// Controller for managing workspaces.
+/// </summary>
 [ApiController]
 [Route("api/workspaces")]
 public sealed class WorkspacesController : ControllerBase
@@ -15,6 +18,12 @@ public sealed class WorkspacesController : ControllerBase
         _resourceService = resourceService;
     }
 
+    /// <summary>
+    /// Creates a new workspace.
+    /// </summary>
+    /// <param name="request">Workspace creation data.</param>
+    /// <param name="cancellationToken">Request cancellation token.</param>
+    /// <returns>Created workspace.</returns>
     [HttpPost]
     [ProducesResponseType(typeof(ResourceDto), StatusCodes.Status201Created)]
     public async Task<IActionResult> Create([FromBody] CreateWorkspaceRequest request, CancellationToken cancellationToken)

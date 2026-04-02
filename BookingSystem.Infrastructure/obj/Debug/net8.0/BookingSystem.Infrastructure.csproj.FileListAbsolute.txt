@@ -15,3 +15,4 @@ C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Infrastruc
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Infrastructure\obj\Debug\net8.0\refint\BookingSystem.Infrastructure.dll
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Infrastructure\obj\Debug\net8.0\BookingSystem.Infrastructure.pdb
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Infrastructure\obj\Debug\net8.0\ref\BookingSystem.Infrastructure.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Infrastructure\obj\Debug\net8.0\BookingSystem.Infrastructure.sourcelink.json

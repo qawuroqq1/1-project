@@ -13,3 +13,4 @@ C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Applicatio
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\refint\BookingSystem.Application.dll
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.pdb
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\ref\BookingSystem.Application.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Application\obj\Debug\net8.0\BookingSystem.Application.sourcelink.json

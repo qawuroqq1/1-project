@@ -1,3 +1,9 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace BookingSystem.Application.Contracts.Bookings;
 
-public sealed record CreateBookingRequest(Guid UserId, Guid ResourceId, DateTime StartUtc, DateTime EndUtc);
+public sealed record CreateBookingRequest(
+    [param: Required] Guid UserId,
+    [param: Required] Guid ResourceId,
+    DateTime StartUtc,
+    DateTime EndUtc);

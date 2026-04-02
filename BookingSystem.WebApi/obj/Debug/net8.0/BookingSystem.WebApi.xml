@@ -1,0 +1,83 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>BookingSystem.WebApi</name>
+    </assembly>
+    <members>
+        <member name="T:BookingSystem.WebApi.Controllers.BookingsController">
+            <summary>
+            Controller for managing bookings.
+            </summary>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.BookingsController.Create(BookingSystem.Application.Contracts.Bookings.CreateBookingRequest,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new booking for a selected resource.
+            </summary>
+            <param name="request">Booking creation data.</param>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>Created booking.</returns>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.BookingsController.Cancel(System.Guid,System.Threading.CancellationToken)">
+            <summary>
+            Cancels an existing booking.
+            </summary>
+            <param name="bookingId">Booking identifier.</param>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>No content.</returns>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.BookingsController.GetAll(System.Threading.CancellationToken)">
+            <summary>
+            Returns all bookings.
+            </summary>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>Collection of bookings.</returns>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.BookingsController.GetById(System.Guid,System.Threading.CancellationToken)">
+            <summary>
+            Returns a booking by identifier.
+            </summary>
+            <param name="bookingId">Booking identifier.</param>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>Booking data.</returns>
+        </member>
+        <member name="T:BookingSystem.WebApi.Controllers.MeetingRoomsController">
+            <summary>
+            Controller for managing meeting rooms.
+            </summary>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.MeetingRoomsController.Create(BookingSystem.Application.Contracts.Resources.CreateMeetingRoomRequest,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new meeting room.
+            </summary>
+            <param name="request">Meeting room creation data.</param>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>Created meeting room.</returns>
+        </member>
+        <member name="T:BookingSystem.WebApi.Controllers.UsersController">
+            <summary>
+            Controller for managing users.
+            </summary>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.UsersController.Create(BookingSystem.Application.Contracts.Users.CreateUserRequest,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new user.
+            </summary>
+            <param name="request">User creation data.</param>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>Created user.</returns>
+        </member>
+        <member name="T:BookingSystem.WebApi.Controllers.WorkspacesController">
+            <summary>
+            Controller for managing workspaces.
+            </summary>
+        </member>
+        <member name="M:BookingSystem.WebApi.Controllers.WorkspacesController.Create(BookingSystem.Application.Contracts.Resources.CreateWorkspaceRequest,System.Threading.CancellationToken)">
+            <summary>
+            Creates a new workspace.
+            </summary>
+            <param name="request">Workspace creation data.</param>
+            <param name="cancellationToken">Request cancellation token.</param>
+            <returns>Created workspace.</returns>
+        </member>
+    </members>
+</doc>

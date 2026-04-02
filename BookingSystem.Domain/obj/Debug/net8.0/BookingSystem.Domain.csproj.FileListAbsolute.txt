@@ -9,3 +9,4 @@ C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Domain\obj
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Domain\obj\Debug\net8.0\refint\BookingSystem.Domain.dll
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Domain\obj\Debug\net8.0\BookingSystem.Domain.pdb
 C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Domain\obj\Debug\net8.0\ref\BookingSystem.Domain.dll
+C:\Users\Данияр\Desktop\myapplication\ConsoleApp1\BookingSystem.Domain\obj\Debug\net8.0\BookingSystem.Domain.sourcelink.json
